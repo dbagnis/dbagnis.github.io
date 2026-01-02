@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyectos Técnicos — Dardo Bagnis</title>
+  <style>
+  :root {
+    --bg: #0f0f15;
+    --fg: #f0f0f5;
+    --accent: #4ade80;
+    --accent2: #2dd4bf;
+    --border: #2a2a35;
+    --card-bg: #1a1a25;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    line-height: 1.7;
+    padding: 1.5rem;
+  }
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.6rem;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  @media (min-width: 768px) {
+    h1 { font-size: 2.8rem; }
+  }
+  .subtitle {
+    color: #b0b0c0;
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .project {
+    margin-bottom: 2.8rem;
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  @media (max-width: 600px) {
+    .project {
+      padding: 1.6rem;
+    }
+  }
+  .project h2 {
+    font-size: 1.7rem;
+    margin-bottom: 1.1rem;
+    color: var(--accent);
+  }
+  @media (min-width: 768px) {
+    .project h2 { font-size: 1.9rem; }
+  }
+  .project h3 {
+    font-size: 1.25rem;
+    margin: 1.2rem 0 0.7rem;
+    color: var(--accent2);
+  }
+  p, ul {
+    margin-bottom: 1.1rem;
+    font-size: 1.02rem;
+  }
+  @media (max-width: 600px) {
+    p, ul {
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+  }
+  ul {
+    padding-left: 1.6rem;
+  }
+  li {
+    margin-bottom: 0.4rem;
+  }
+  .status {
+    display: inline-block;
+    margin-top: 0.9rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.98rem;
+  }
+  .status.done {
+    background: rgba(74, 222, 128, 0.15);
+    color: #a7f3d0;
+  }
+  .status.in-progress {
+    background: rgba(59, 130, 246, 0.15);
+    color: #93c5fd;
+  }
+  footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    color: #808095;
+    font-size: 0.98rem;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 600px) {
+    body { padding: 1rem; }
+    .container { max-width: 100%; }
+    footer { font-size: 0.92rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛠️ Proyectos Técnicos</h1>
+          <!-- Foto destacada -->
+    <div style="text-align: center; margin: 2rem 0;">
+      <img src="Dardo.jpg" alt="Dardo Bagnis actualizando sistema seguridad perimetral con múltiples monitores y nodos con Doppler Ward 2" 
+           style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+    </div>
+      <p class="subtitle">Dardo Bagnis actualizando sistema seguridad perimetral con múltiples monitores y nodos con Doppler Ward 2</p>
+    </header>   
+
+    <!-- Doppler Ward -->
+    <div class="project">
+      <h2>📡 Doppler Ward (2023–2025)</h2>
+      <h3>Problema</h3>
+      <p>Sistema perimetral obsoleto basado en alambrado de alta tensión, con alta tasa de falsas alarmas, mantenimiento costoso y nula inteligencia de detección.</p>
+      
+      <h3>Solución y evolución</h3>
+      <ul>
+        <li><strong>Fase 1 (2023)</strong>: Nodos ESP32 con 5 sensores HB100 cada uno, comunicación WiFi 2.4 GHz, servidor central que filtra eventos.</li>
+        <li><strong>Fase 2 (2024)</strong>: Clasificación mediante <strong>Deep Learning</strong> entrenado con datos reales (personas, animales, clima). Envío de datos solo al detectar movimiento. Sistema "anti-crash" para detectar sabotajes.</li>
+        <li><strong>Fase 3 (2025, en desarrollo)</strong>: Pre-amplificador <strong>heterodino</strong> antes del ADC del ESP32 → mejora relación señal/ruido → menos falsos positivos.</li>
+      </ul>
+      
+      <h3>Tecnologías</h3>
+      <p>ESP32, HB100, C++, Arduino IDE, VS Code, Deep Learning, WiFi, SQLite, Flask, HTML/CSS/JS.</p>
+      
+      <span class="status done">✅ Fase 1 y 2: Terminadas y en uso</span><br>
+      <span class="status in-progress">🚧 Fase 3: En desarrollo</span>
+    </div>
+
+    <!-- Cerca Inteligente -->
+    <div class="project">
+      <h2>⚡ Cerca Inteligente con Alerta Móvil</h2>
+      <h3>Problema</h3>
+      <p>Protección perimetral eléctrica sin monitoreo remoto ni autonomía energética.</p>
+      
+      <h3>Solución</h3>
+      <p>Sistema autónomo que electrifica un cerco y detecta intrusiones. Al activarse, envía una alerta directamente al celular mediante WiFi. Alimentado por batería de plomo con cargador solar integrado. Configuración de red fácil mediante <strong>WiFiManager</strong (interfaz web para conectar a cualquier red WiFi sin reprogramar).</p>
+      
+      <h3>Tecnologías</h3>
+      <p>ESP32, batería de plomo, panel solar, regulador de carga, WiFiManager, notificaciones móviles (HTTP/Telegram/Email según implementación).</p>
+      
+      <span class="status done">✅ Terminado</span>
+    </div>
+
+    <!-- Gadget Doppler -->
+    <div class="project">
+      <h2>🎒 Gadget Doppler (2025)</h2>
+      <h3>Problema</h3>
+      <p>Necesidad de alerta portátil para campistas, sin redes ni configuración.</p>
+      
+      <h3>Solución</h3>
+      <p>Dispositivo autónomo con sensor RCWL-1605, buzzer y LED de 3W. Alerta sonora y lumínica al detectar movimiento. Diseño robusto, estanco, con batería 18650.</p>
+      
+      <h3>Tecnologías</h3>
+      <p>Hardware autónomo, ajuste manual de sensibilidad. Futuro: sensores de 24 GHz.</p>
+      
+      <span class="status done">✅ Terminado</span>
+    </div>
+
+    <!-- Tótem Contaminación -->
+    <div class="project">
+      <h2>🌫️ Tótem Indicador de Contaminación (2025)</h2>
+      <h3>Problema</h3>
+      <p>Falta de información ambiental en tiempo real para ciudadanos y escuelas.</p>
+      
+      <h3>Solución</h3>
+      <p>Tótem público con pantalla que muestra temperatura, humedad, presión, gases y ruido. Datos almacenados para análisis y concientización.</p>
+      
+      <h3>Tecnologías</h3>
+      <p>ESP32, sensores ambientales, C++, Python, Flask, SQLite, HTML/CSS.</p>
+      
+      <span class="status in-progress">🚧 En proceso</span>
+    </div>
+
+    <!-- Tótem Velocidad -->
+    <div class="project">
+      <h2>🚗 Tótem de Penalización por Velocidad (2025)</h2>
+      <h3>Problema</h3>
+      <p>Exceso de velocidad en barrios cerrados.</p>
+      
+      <h3>Solución</h3>
+      <p>Mide velocidad con HB100 + ESP32-CAM. Si se excede el límite: muestra velocidad en display de 14", activa alerta visual, toma fotografía y guarda el evento (microSD o servidor).</p>
+      
+      <h3>Tecnologías</h3>
+      <p>ESP32-CAM, HB100, C++, SQLite, XAMPP.</p>
+      
+      <span class="status done">✅ Terminado</span>
+    </div>
+
+    <!-- Estación Meteorológica -->
+    <div class="project">
+      <h2>☁️ Estación Meteorológica Comunitaria (2025)</h2>
+      <h3>Problema</h3>
+      <p>Monitoreo climático para uso comunitario y educativo.</p>
+      
+      <h3>Solución</h3>
+      <p>Nodos ESP8266 + BME280 que envían datos a servidor Flask. Web con gráficos en tiempo real. Usa <strong>Deep Sleep</strong> para ahorro energético, escalable con múltiples nodos. Futuro: comunicación LoRa.</p>
+      
+      <h3>Tecnologías</h3>
+      <p>ESP8266, BME280, Python, Flask, SQLite, JavaScript.</p>
+      
+      <span class="status done">✅ Prototipo funcional</span><br>
+      <span class="status in-progress">🏫 Despliegue en escuelas en proceso</span>
+    </div>
+
+    <footer>
+      <p>Todos los proyectos priorizan robustez, bajo consumo, escalabilidad y uso educativo.<br>
+      Código disponible bajo licencia MIT.<br>
+      Desarrollado por <a href="https://github.com/dbagnis">Dardo Bagnis</a></p>
+    </footer>
+  </div>
+</body>
+</html>
